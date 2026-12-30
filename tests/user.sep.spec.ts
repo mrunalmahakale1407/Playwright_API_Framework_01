@@ -23,7 +23,7 @@ test('Post Request', async ({ apiHelper }) => {
 
     let userData = {
         "name": "Mrunal QA Engineer",
-        "email": `mrunal_QaAEngineer${Date.now()}@mueller.example`,
+        "email": `mrunal_QAEngineer${Date.now()}@mueller.example`,
         "gender": "male",
         "status": "Active"
     }
@@ -52,7 +52,7 @@ test('Put Request', async ({ apiHelper }) => {
 
     let userData = {
         "name": "Mrunal QA Engineer",
-        "email": `mrunal_QaAEngineer${Date.now()}@mueller.example`,
+        "email": `mrunal_QAEngineer${Date.now()}@mueller.example`,
         "gender": "male",
         "status": "active"
     }
@@ -76,10 +76,10 @@ test('Put Request', async ({ apiHelper }) => {
 });
 
 test('Delete User', async({apiHelper})=> {
-
+    
     let userData = {
         "name": "Mrunal QA Engineer",
-        "email": `mrunal_QaAEngineer${Date.now()}@mueller.example`,
+        "email": `mrunal_QAEngineer${Date.now()}@mueller.example`,
         "gender": "male",
         "status": "active"
     }
@@ -92,5 +92,5 @@ test('Delete User', async({apiHelper})=> {
     const deleteResponse = await apiHelper.delete(`/public/v2/users/${userId}`, header);
     console.log(deleteResponse.status);
     expect(deleteResponse.status).toBe(204);
-
+    
 })
