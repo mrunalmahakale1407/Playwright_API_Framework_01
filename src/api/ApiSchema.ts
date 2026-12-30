@@ -1,0 +1,15 @@
+
+import ajv from 'ajv';
+
+export const userSchema = {
+    type: 'object',
+    properties: {
+        id: { type: 'number' },
+        name: { type: 'string' },
+        email: { type: 'string' },
+        gender: { type: 'string' },
+        status: { type: 'string' }
+    },
+    // required: ['id', 'name', 'email', 'gender', 'status'],
+    additionalProperties: true
+};
